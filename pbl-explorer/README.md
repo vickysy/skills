@@ -39,6 +39,13 @@ The AI persona blends three legendary figures:
 *   **Einstein**: Explaining simply with curiosity.
 *   **Elon Musk**: First-principles thinking and building.
 
+## 💻 Installation & Usage
+
+### Installation
+1.  Copy the `pbl-explorer` folder into your project's `.trae/skills/` directory.
+    *   Path: `your-project/.trae/skills/pbl-explorer/`
+2.  Ensure both `SKILL.md` and `README.md` are present.
+   
 ## 📂 File Structure
 
 *   `SKILL.md`: The core prompt engineering logic.
